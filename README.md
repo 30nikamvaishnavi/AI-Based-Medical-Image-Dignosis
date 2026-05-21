@@ -49,5 +49,5 @@ Update these if you move files to a different location.
 - For production use, avoid hardcoding absolute paths in `app/app.py`.
 
 ## License
-Add your license here (e.g., MIT). 
+MIT
 
