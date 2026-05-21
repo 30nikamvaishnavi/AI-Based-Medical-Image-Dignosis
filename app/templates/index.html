@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Medical Image Diagnosis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smart AI Medical Image Diagnosis</h1>
+            <p>Upload X-ray, CT, or MRI images for instant analysis.</p>
+            <a href="/upload" class="btn">Analyze Your Image</a>
+        </div>
+        <div class="hero-animation">
+            <img src="{{ url_for('static', filename='assets/images/ai-brain.png') }}" alt="AI Brain">
+        </div>
+    </section>
+
+    
+    <section class="modalities">
+        <h2>Our Analysis</h2>
+        <div class="cards">
+            <div class="card"><img src="{{ url_for('static', filename='assets/images/xray-icon.png') }}" alt=""><h3>Chest X-ray</h3></div>
+            <div class="card"><img src="{{ url_for('static', filename='assets/images/ct-icon.png') }}" alt=""><h3>CT Scan</h3></div>
+            <div class="card"><img src="{{ url_for('static', filename='assets/images/mri-icon.png') }}" alt=""><h3>Brain MRI</h3></div>
+        </div>
+    </section>
+
+    
+    <section class="ai-benefits">
+        <h2>Why Choose AI?</h2>
+        <div class="stats">
+            <div>Accuracy: 100%</div>
+            <div>Speed: 5x Faster</div>
+            <div>Reliability: 24/7 AI Support</div>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

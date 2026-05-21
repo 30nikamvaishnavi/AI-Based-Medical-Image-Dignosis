@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Your Image for Diagnosis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+   
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smart AI Medical Image Diagnosis</h1>
+            <p>Upload your image to be analyzed for potential medical conditions.</p>
+            <a href="/" class="btn">Back to Home</a>
+        </div>
+    </section>
+
+  
+    <section class="image-upload">
+        <h2>Upload Your Image for Diagnosis</h2>
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+            <label for="file-upload" class="file-label">Choose Image</label>
+            <input type="file" name="file" id="file-upload" accept="image/*" required>
+            <div id="file-name-display" class="file-name"></div>
+            <button type="submit">Upload & Predict</button>
+        </form>
+    </section>
+
+    <script>
+        
+        document.getElementById('file-upload').addEventListener('change', function(e) {
+            const fileName = e.target.files[0] ? e.target.files[0].name : '';
+            document.getElementById('file-name-display').textContent = fileName;
+        });
+    </script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
