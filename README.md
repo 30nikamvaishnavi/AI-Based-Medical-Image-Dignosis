@@ -48,6 +48,7 @@ Update these if you move files to a different location.
 - This repository uses a `.gitignore` to avoid committing large files like datasets and model weights.
 - For production use, avoid hardcoding absolute paths in `app/app.py`.
 
-## License
-MIT
+
+
+
 
