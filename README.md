@@ -4,7 +4,8 @@ A Flask-based web application for classifying medical images (e.g., **Pneumonia 
 
 ## Features
 - Flask web UI (upload + prediction pages)
-- Image preprocessing and inference using a pre-trained TensorFlow/Keras model
+- **Machine Learning (TensorFlow/Keras) inference** for medical image classification
+- Image preprocessing + `model.predict(...)` based predictions
 - Confidence thresholding
 
 ## Project Structure
